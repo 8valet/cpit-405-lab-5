@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NBA Player Stats</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header><div><p class="eyebrow">Season leaders</p><h1>NBA Player Stats</h1></div><button id="dark-mode-toggle" type="button" aria-pressed="false">Dark mode</button></header>
+    <section class="toolbar" aria-label="Player filters">
+      <label>Search players<input type="search" id="search" placeholder="Name or team"></label>
+      <label>Team<select id="team-filter"><option value="all">All teams</option></select></label>
+    <p id="result-count" aria-live="polite"></p>
+    </section>
+    <div class="table-wrap"><table id="player-stats"><thead><tr><th scope="col">Name</th><th scope="col">Team</th><th scope="col">Points</th><th scope="col">Rebounds</th><th scope="col">Assists</th></tr></thead><tbody id="player-rows"></tbody></table></div>
+    <p id="player-hover" class="source-note" aria-live="polite">Point to a player row to preview its name.</p>
+    <p class="source-note">Player statistics are sample data from the provided Lab 5 starter.</p>
+  </main>
+  <script src="starter.js"></script><script src="script.js"></script>
+</body>
+</html>
